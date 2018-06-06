@@ -114,9 +114,11 @@ REST API
 
 **Návratová hodnota:**  *objekt* `InvoiceInitDataAjaxModel` *s vlastnostmi:*
 
-``string UserId { get; set; }
+```
+ string UserId { get; set; }
  public string DisplayName
- public List<object> InvoiceList``
+ public List<object> InvoiceList
+```
 
 **Parametry:** *žádné*
 
@@ -129,12 +131,14 @@ REST API
 
 **Návratová hodnota:** *objekt* `UserSettingsAjaxModel` *s vlastnostmi:* 
 
-``string BTCXPUB
+```
+ string BTCXPUB
  string LTCXPUB
  string ETHAccount
  string XMRAddress
  string XMRPrivateViewKey
- string XMRPublicViewKey``
+ string XMRPublicViewKey
+```
 
 **Parametry:** `string id` *id uživatele*
 
