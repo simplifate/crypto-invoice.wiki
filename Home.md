@@ -32,20 +32,20 @@ Ukázka requestu pro RabbitMQ, message je JSON RPC notification zakódovaný v U
 **Název fronty:** *WebAPI*
 
 
-### `TransactionSeen(string CurrencyCode, string Address, double Amount, string TXID)`
+### `TransactionSeen(string CurrencyCode, string Address, double Amount, string TXID, int Timestamp)`
   
 **Popis:** *Oznámí, že na adresu přišla transakce, ale ještě není potvrzená v Blockchainu.*
 
-**Parametry:** `string CurrencyCode, string Address, double Amount, string TXID` *kód měny, adresa, částka transakce, Id transakce*
+**Parametry:** `string CurrencyCode, string Address, double Amount, string TXID, int Timestamp` *kód měny, adresa, částka transakce, Id transakce, čas transakce ve formátu unix epoch*
 
 **Název fronty:** *WebAPI*
 
 
-### `TransactionConfirmed(string CurrencyCode, string Address, double Amount, string TXID)`
+### `TransactionConfirmed(string CurrencyCode, string Address, double Amount, string TXID, int Timestamp)`
   
 **Popis:** *V případě, že má transakce dostatečný počet potvrzení, odstraní ji ze sledování na Blockchain Observeru.*
 
-**Parametry:** `string CurrencyCode, string Address, double Amount, string TXID` *kód měny, adresa, částka transakce, Id transakce*
+**Parametry:** `string CurrencyCode, string Address, double Amount, string TXID, int Timestamp` *kód měny, adresa, částka transakce, Id transakce, čas transakce ve formátu unix epoch*
 
 **Název fronty:** *WebAPI*
 
